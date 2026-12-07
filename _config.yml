@@ -80,11 +80,11 @@ analytics:
 # Site Author
 author:
   name             : "Dr. Lukas Brunner"
-  avatar           : "picture_formal_q_small.jpg"
+  avatar           : "portrait_formal_q_small.jpg"
   bio              : "Senior Researcher | University of Hamburg"
   location         :
   employer         : "University of Hamburg"
-  employer_url     : "https://www.fnk.uni-hamburg.de/2-research/research-group-climate-extremes.html"
+  employer_url     : "https://www.cliccs.uni-hamburg.de/de/about-cliccs/people-register/brunner.html"
   pubmed           :
   googlescholar    : "https://scholar.google.ch/citations?user=dHMZRfwAAAAJ&hl=en"
   email            : "lukas.brunner@uni-hamburg.de"
